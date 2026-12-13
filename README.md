@@ -3,11 +3,12 @@
 A complete E-commerce Sales Analysis Dashboard built in Power BI to track Sales, Profit, Quantity and Customer behaviour.
 
 ### Live Dashboard Preview
-![Dashboard](https://github.com/nishantsingh20/Ecommerce-Dashboard-powerBI-/blob/main/Sales%20Dashboard.pbix)
+https://github.com/user-attachments/assets/150d4463-92c2-47e2-b152-1576bb4b44c7
 
 ### Key KPIs
 - **Total Sales:** 9K
-- **Total Quantity:** 126
+
+
 - **Total Profit:** 1K
 - **Profit Margin:** 19.45%
 
